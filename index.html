@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0A1F44" />
+  <meta name="description" content="VitalGuard — Monitorización inteligente de salud en tiempo real. Tecnología médica de precisión para quien cuida lo que importa." />
+  <meta name="keywords" content="VitalGuard, salud, wearable, ECG, SpO2, monitorización, startup salud" />
+  <meta property="og:title" content="VitalGuard — Tu salud, monitorizada en tiempo real" />
+  <meta property="og:description" content="Tecnología médica de precisión con inteligencia artificial. Detecta anomalías antes de que ocurran." />
+  <meta property="og:type" content="website" />
+  <title>VitalGuard — Tu salud, monitorizada en tiempo real</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Global SVG gradients (reused in nav / footer / icons) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="lgLogo" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#2563EB"/>
+        <stop offset="100%" stop-color="#10B981"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Custom cursor (desktop fine pointer only) -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__ring"></div>
+    <div class="cursor__dot"></div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Page transition loader -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true"><div class="page-loader__bar"></div></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#/" class="nav__logo" data-hover aria-label="VitalGuard inicio">
+        <span class="nav__logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28">
+            <path d="M16 2 L28 7 V16 C28 23 22 28 16 30 C10 28 4 23 4 16 V7 Z" fill="url(#lgLogo)"/>
+            <path d="M9 17 L13 17 L15 13 L17 21 L19 17 L23 17" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="nav__logo-text">VitalGuard</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Principal">
+        <a href="#/" data-hover data-route="/">Inicio</a>
+        <a href="#/producto" data-hover data-route="/producto">Producto</a>
+        <a href="#/como-funciona" data-hover data-route="/como-funciona">Cómo funciona</a>
+        <a href="#/precios" data-hover data-route="/precios">Precios</a>
+        <a href="#/nosotros" data-hover data-route="/nosotros">Quiénes somos</a>
+        <a href="#/contacto" data-hover data-route="/contacto">Contacto</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a href="#/contacto" class="btn btn--primary" data-hover>
+          Hablar con ventas
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" data-hover>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__mobile" id="navMobile">
+      <a href="#/" data-hover data-route="/">Inicio</a>
+      <a href="#/producto" data-hover data-route="/producto">Producto</a>
+      <a href="#/como-funciona" data-hover data-route="/como-funciona">Cómo funciona</a>
+      <a href="#/precios" data-hover data-route="/precios">Precios</a>
+      <a href="#/nosotros" data-hover data-route="/nosotros">Quiénes somos</a>
+      <a href="#/contacto" data-hover data-route="/contacto">Contacto</a>
+      <a href="#/contacto" class="btn btn--primary btn--full" data-hover>Hablar con ventas</a>
+    </div>
+  </header>
+
+  <!-- ============ SPA OUTLET ============ -->
+  <main id="app" class="app" role="main" aria-live="polite"></main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#/" class="nav__logo" data-hover>
+          <span class="nav__logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24">
+              <path d="M16 2 L28 7 V16 C28 23 22 28 16 30 C10 28 4 23 4 16 V7 Z" fill="url(#lgLogo)"/>
+              <path d="M9 17 L13 17 L15 13 L17 21 L19 17 L23 17" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="nav__logo-text">VitalGuard</span>
+        </a>
+        <p>Tecnología médica para una vida más tranquila.</p>
+      </div>
+      <div>
+        <h4>Producto</h4>
+        <a href="#/producto" data-hover>AURA Band</a>
+        <a href="#/producto" data-hover>Hub</a>
+        <a href="#/producto" data-hover>Sensores</a>
+        <a href="#/precios" data-hover>Precios</a>
+      </div>
+      <div>
+        <h4>Empresa</h4>
+        <a href="#/nosotros" data-hover>Quiénes somos</a>
+        <a href="#/nosotros" data-hover>Equipo</a>
+        <a href="#/contacto" data-hover>Prensa</a>
+        <a href="#/contacto" data-hover>Carreras</a>
+      </div>
+      <div>
+        <h4>Soporte</h4>
+        <a href="#/contacto" data-hover>Contacto</a>
+        <a href="#/contacto" data-hover>Centro de ayuda</a>
+        <a href="#/contacto" data-hover>Garantía</a>
+        <a href="#/contacto" data-hover>Privacidad</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 VitalGuard Health Technologies, S.L.</span>
+      <span>Hecho con precisión en España</span>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS (modular) ============ -->
+  <script src="js/router.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
